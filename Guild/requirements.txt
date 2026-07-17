@@ -1,0 +1,5 @@
+# OpenSwarm: https://github.com/openswarm-ai/openswarm (PyPI: openswarm-ai)
+openswarm-ai==1.1.0
+google-genai>=1.0.0
+streamlit>=1.40.0
+python-dotenv>=1.0.0
